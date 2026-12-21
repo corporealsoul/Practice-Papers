@@ -1,0 +1,3 @@
+Ansible Lab Host: localhost
+Managed by: ansible-core 2.22.1
+Python Interpreter: /usr/bin/python3

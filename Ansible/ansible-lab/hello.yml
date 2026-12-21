@@ -1,0 +1,18 @@
+---
+- name: Local WSL sanity check
+  hosts: local
+  gather_facts: false
+
+  tasks:
+    - name: Ping localhost
+      ansible.builtin.ping:
+
+    - name: Check system Python version
+      ansible.builtin.command:
+        cmd: /usr/bin/python3 --version
+      register: py_ver
+      changed_when: false
+
+    - name: Print Python version
+      ansible.builtin.debug:
+        msg: "{{ py_ver.stdout }}"

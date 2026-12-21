@@ -1,0 +1,17 @@
+---
+- name: Render lab status file idempotently
+  hosts: local
+  gather_facts: false
+
+  tasks:
+    - name: Ensure output directory exists
+      ansible.builtin.file:
+        path: /home/corporealsoul/ansible-lab/output
+        state: directory
+        mode: "0755"
+
+    - name: Render lab MOTD from template
+      ansible.builtin.template:
+        src: templates/lab_motd.j2
+        dest: /home/corporealsoul/ansible-lab/output/lab_motd.txt
+        mode: "0644"
