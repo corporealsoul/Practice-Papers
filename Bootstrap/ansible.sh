@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-SRC_LAB="/mnt/d/PracticePapers/Ansible/ansible-lab"
+SRC_LAB="/mnt/d/GITRepos/Practice-Papers/Ansible/ansible-lab"
 DEST_HOME="${HOME}"
 
 echo "==> Updating and upgrading APT packages..."

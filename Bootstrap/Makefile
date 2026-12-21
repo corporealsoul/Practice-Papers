@@ -19,6 +19,6 @@ ansible:
 	"$(ANSIBLE_SCRIPT)"
 
 docker:
-        @echo "==> [3/3] Running $(DOCKER_SCRIPT)"
-        @test -x "$(DOCKER_SCRIPT)" || chmod +x "$(DOCKER_SCRIPT)"
-        "$(DOCKER_SCRIPT)"
+	@echo "==> [3/3] Running $(DOCKER_SCRIPT)"
+	@test -x "$(DOCKER_SCRIPT)" || chmod +x "$(DOCKER_SCRIPT)"
+	"$(DOCKER_SCRIPT)"

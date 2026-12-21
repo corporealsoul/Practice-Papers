@@ -1,7 +1,7 @@
-corporealsoul@corporealsoul:~$ cd /mnt/d/PracticePapers/Bootstrap
+corporealsoul@corporealsoul:~$ cd /mnt/d/GITRepos/Practice-Papers/Bootstrap
 
-corporealsoul@corporealsoul:/mnt/d/PracticePapers/Bootstrap$ sudo apt install make
+corporealsoul@corporealsoul:/mnt/d/GITRepos/Practice-Papers/Bootstrap$ sudo apt install make
 
-corporealsoul@corporealsoul:/mnt/d/PracticePapers/Bootstrap$ make all
+corporealsoul@corporealsoul:/mnt/d/GITRepos/Practice-Papers/Bootstrap$ make all
 
-corporealsoul@corporealsoul:/mnt/d/PracticePapers/Bootstrap$ source ~/.bashrc
+corporealsoul@corporealsoul:/mnt/d/GITRepos/Practice-Papers/Bootstrap$ sudo reboot now
