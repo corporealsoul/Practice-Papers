@@ -2,4 +2,7 @@
 
 # echo "Counting Positional Arguments"
 
-echo "You passed $# argument(s)."
+echo "Host: $(hostname)"
+echo "Shell: $SHELL"
+echo "Argument count: $#"
+echo "All args: $*"

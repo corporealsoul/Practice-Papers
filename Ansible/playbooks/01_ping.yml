@@ -1,9 +1,0 @@
----
-- name: Verify local connectivity
-  hosts: localhost
-  connection: local # Run directly without SSH
-  gather_facts: false # Skip host fact collection for speed
-
-  tasks:
-    - name: Ping the local machine
-      ansible.builtin.ping:

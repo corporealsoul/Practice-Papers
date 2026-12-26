@@ -1,0 +1,25 @@
+total 0
+drwxrwxrwx 1 corporealsoul corporealsoul 512 Dec 26 06:02 .
+drwxrwxrwx 1 corporealsoul corporealsoul 512 Dec 21 23:52 ..
+-rwxrwxrwx 1 corporealsoul corporealsoul 222 Dec 19 07:23 10_Appending_a_Line_to_a_Scratch_Log_File.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 191 Dec 24 05:12 11_Hello_and_Current_Time.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 190 Dec 24 05:30 12_Where_Am_I.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 275 Dec 24 05:35 13_Quick_Directory_Peek.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 131 Dec 24 05:37 14_Two_Argument_Banner.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 147 Dec 24 05:38 15_Environment_Snapshot.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 191 Dec 24 07:00 16_Practice_File_Stamp.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 230 Dec 26 05:35 17_Variable_Overwrite_and_Reuse.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 186 Dec 26 05:55 18_Shift_Through_Arguments.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 184 Dec 26 06:02 19_Save_Directory_Snapshot.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul  72 Dec  5 11:17 1_Basic_Output_and_echo.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 155 Dec  5 11:28 2_Storing_and_Printing_Variables.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 150 Dec  5 16:31 3_Checking_Current_Directory_and_Listing_Files.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 136 Dec  5 16:45 4_Printing_the_Current_Date_and_Time.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 260 Dec  6 05:21 5_Reading_Your_First_Positional_Argument.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 157 Dec 19 05:47 6_Checking_Who_You_Are_and_Your_Hostname.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 152 Dec 21 15:19 7_Counting_Positional_Arguments.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 206 Dec 19 07:06 8_Printing_Multiple_Positional_Arguments_Safely.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 163 Dec 22 09:58 9_Listing_Only_One_Target_Directory.sh
+-rwxrwxrwx 1 corporealsoul corporealsoul 234 Dec 24 07:00 bash_practice.log
+-rwxrwxrwx 1 corporealsoul corporealsoul   0 Dec 26 06:02 ls_Sat Dec 26 06:02:31 UTC 2026.txt
+-rwxrwxrwx 1 corporealsoul corporealsoul 122 Dec 22 17:45 playground.sh
